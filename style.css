@@ -1,0 +1,2172 @@
+body {
+    padding: 0;
+    margin: 0;
+    background-color: #F9F9FB;
+    overflow-x: hidden;
+
+}
+
+body::-webkit-scrollbar {
+    display: none;
+}
+
+#header {
+
+    width: 100%;
+    box-sizing: border-box;
+    display: flex;
+}
+
+#headerLeft {
+    width: 30%;
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+    padding: 10px 6%;
+    z-index: 3;
+    opacity: 1;
+
+}
+
+#headerRight {
+    width: 70%;
+    display: flex;
+    align-items: center;
+    justify-content: right;
+    gap: 10%;
+    box-sizing: border-box;
+    padding: 0 50px;
+}
+
+#headerRight a {
+    cursor: pointer;
+    text-decoration: none;
+    color: black;
+    font-family: 'Rubik';
+    font-size: 15px;
+}
+
+#headerRight a:first-child {
+    font-weight: bold;
+}
+
+
+
+
+#mobileNav {
+    display: none;
+
+
+}
+
+
+
+
+
+#webIntroBody {
+    width: 100%;
+    position: relative;
+    height: 850px;
+}
+
+
+
+
+#webIntroBodyLeft {
+    box-sizing: border-box;
+    width: 100%;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    position: absolute;
+    top: 40%;
+    transform: translateY(-40%);
+    left: 10%;
+    z-index: 1;
+    animation: textAnimation .3s ease-in-out;
+}
+
+#webIntroBodyLeft #subTextIntro {
+    font-size: 32px;
+    font-family: 'Roboto';
+
+}
+
+@keyframes textAnimation {
+    from {
+        top: -100%
+    }
+
+    to {
+        top: 40%;
+    }
+}
+
+#webIntroBodyLeft #mainTextIntro {
+    font-size: 120px;
+    font-family: 'Cinzel Decorative';
+    font-weight: bold;
+}
+
+#webIntroBodyLeft button {
+    font-family: 'Comfortaa';
+    width: 189px;
+    padding: 18px;
+    border-radius: 25px;
+    border: none;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+
+#webIntroBodyImgBodyRight {
+    width: calc(100% - 20%);
+    right: 0;
+    position: absolute;
+    top: 70%;
+    transform: translateY(-70%);
+    padding: 30px 6%;
+    display: flex;
+    justify-content: end;
+    gap: 20px;
+    animation: introImageAnimation .3s ease-in-out;
+}
+
+@keyframes introImageAnimation {
+    from {
+        right: -100%;
+    }
+
+    to {
+        right: 0;
+    }
+}
+
+#webIntroBodyImgBodyRight img {
+    width: 80%;
+    align-items: end;
+    text-align: end;
+    position: relative;
+    z-index: 0;
+    opacity: 0.7;
+
+}
+
+
+
+
+
+
+
+
+#profileBody {
+    background: linear-gradient(#1C1C1C, #313131);
+    width: 100%;
+    height: 800px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 3%;
+    box-sizing: border-box;
+
+}
+
+
+#profileName {
+    font-family: 'Cinzel';
+    font-size: 40px;
+}
+
+#profileSubText {
+    font-family: 'Roboto';
+    font-size: 16px;
+}
+
+
+#profileImageBody {
+    width: fit-content;
+    height: fit-content;
+    margin: 20px auto;
+}
+
+#profileImageBody img {
+    width: 483px;
+    aspect-ratio: 1/1;
+    border-radius: 50%;
+    border: 5px solid white;
+}
+
+#profileQuote {
+    font-family: 'Roboto';
+    font-size: 16px;
+    width: 40%;
+    margin: 0 auto 10px auto;
+}
+
+
+#profilePhobeNumberBody {
+    font-family: 'Roboto';
+    font-size: 20px;
+    display: flex;
+    gap: 10px;
+    margin: 0 auto;
+    align-items: center;
+}
+
+
+
+
+
+
+
+#getItSoldBody {
+    width: 100%;
+    height: fit-content;
+    padding: 0 0 6% 0;
+    box-sizing: border-box;
+
+}
+
+
+#getItSoldContents {
+    width: 100%;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+
+
+}
+
+#getItSoldHeader {
+    padding: 50px;
+    text-align: center;
+    font-family: 'Antic Didone';
+    font-size: 40px;
+}
+
+#content-1,
+#content-2,
+#content-3 {
+
+    width: 70%;
+    margin: auto;
+    display: flex;
+    gap: 0;
+
+}
+
+#content-1-left,
+#content-3-left {
+    width: 100%;
+
+}
+
+#content-1-left img,
+#content-3-left img {
+    width: 100%;
+    height: 100%;
+}
+
+#content-2-rightUnique {
+    width: 100%;
+}
+
+#content-2-rightUnique img {
+    width: 100%;
+    height: 100%;
+}
+
+#content-2-leftUnique {
+    width: 100%;
+    background-color: rgb(44, 62, 80, 90%);
+    color: white;
+    padding: 2%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+}
+
+#content-1-right,
+#content-3-right {
+    width: 100%;
+    background-color: rgb(44, 62, 80, 90%);
+    color: white;
+    padding: 2%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+
+}
+
+#content-1-right #content-1-mainText,
+#content-2-leftUnique #content-2-mainText,
+#content-3-right #content-3-mainText {
+    font-family: 'Lato';
+    font-size: 24px;
+}
+
+#content-1-right #content-1-subText,
+#content-2-leftUnique #content-2-subText,
+#content-3-right #content-3-subText {
+    font-family: 'Lato';
+    font-size: 16px;
+}
+
+
+
+
+
+#find-your-dream-home-body {
+
+    width: 100%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+}
+
+#find-your-dream-home-title {
+    font-family: 'Cinzel';
+    font-size: 40px;
+
+}
+
+#content-search-1,
+#content-search-2 {
+    width: 50%;
+    margin: auto;
+    display: flex;
+    gap: 15px;
+}
+
+#content-search-1 select,
+#content-search-2 select {
+    width: 100%;
+    padding: 10px;
+    cursor: pointer;
+    color: rgb(70, 70, 70);
+}
+
+#content-search-2 input {
+    width: 90%;
+}
+
+#content-search-2 button {
+    padding: 10px;
+    width: 100%;
+    border: none;
+    color: white;
+    background-color: rgb(44, 62, 80, 90%);
+    cursor: pointer;
+}
+
+
+
+
+
+#find-your-dream-home-results-body {
+    width: 100%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px 0;
+}
+
+#find-your-dream-home-results-header {
+    width: 60%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#find-your-dream-home-results-right select {
+    padding: 10px;
+}
+
+
+
+
+
+
+
+#find-your-dream-home-results-grid-body {
+    background-color: #f3f3f3;
+    padding: 2%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+}
+
+#find-your-dream-home-results-grid-contents {
+    box-sizing: border-box;
+
+    width: 100%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 10px;
+}
+
+@media (max-width:1280px) {
+    #find-your-dream-home-results-grid-contents {
+        box-sizing: border-box;
+
+        width: 100%;
+        margin: auto;
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 10px;
+    }
+
+    #find-your-dream-home-results-header {
+        width: 80%;
+        margin: auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+
+
+
+
+
+
+
+
+}
+
+
+
+#card-body-contents {
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+
+}
+
+#card-body-contents img {
+    max-height: 260px;
+
+}
+
+#card-details {
+    display: flex;
+    flex-direction: column;
+    border-bottom: 1px solid #939393;
+    border-left: 1px solid #939393;
+    border-right: 1px solid #939393;
+    padding: 20px;
+    gap: 5px;
+}
+
+#card-details label:first-child {
+    font-family: 'Roboto';
+    font-size: 26px;
+    font-weight: bold;
+}
+
+#card-details label:last-child {
+    font-size: 15px;
+}
+
+#card-location {
+    margin-top: 5px;
+}
+
+#card-location label {
+    font-size: 15px;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+#card-bed-and-bath {
+    margin-top: 10px;
+    display: flex;
+    gap: 10px;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+
+
+#search-results-grid-navigation {
+    display: flex;
+    gap: 5px;
+    margin: auto;
+
+}
+
+#search-results-grid-navigation button:not(:disabled) {
+    cursor: pointer;
+    border-radius: none;
+    background-color: rgb(44, 62, 80, 90%);
+    color: white;
+}
+
+#search-results-grid-navigation button:focus {
+    background-color: rgb(44, 62, 80, 90%);
+    color: white;
+}
+
+#search-results-grid-navigation button:disabled {
+    cursor: not-allowed;
+
+}
+
+
+
+#partnersBody {
+    width: 100%;
+    padding: 3%;
+    display: flex;
+    justify-content: space-around;
+    box-sizing: border-box;
+    align-items: center;
+}
+
+#partnersBody img {
+    max-width: 100px;
+}
+
+
+
+
+#photo-galery-body {
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 3%;
+}
+
+#photo-galery-body label {
+    font-family: 'Cinzel';
+    font-size: 40px;
+    color: white;
+    text-align: center;
+
+}
+
+#photo-galery-contents-preview {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+#photo-galery-contents-preview img {
+    max-width: 900px;
+}
+
+#photo-galery-contents-preview button {
+    height: 50px;
+    aspect-ratio: 1/3;
+    font-size: 20px;
+    cursor: pointer;
+    background-color: black;
+    border: 1px solid rgb(161, 161, 161);
+    border-radius: 5px;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+
+}
+
+#photo-galery-button-list {
+    display: flex;
+    gap: 10px;
+
+    margin: auto;
+}
+
+#photo-galery-button-list img {
+    max-width: 50px;
+    aspect-ratio: 1/1;
+    cursor: pointer;
+    border: 2px solid black;
+}
+
+#photo-galery-button-list img.active {
+    border: 2px solid white;
+}
+
+
+#our-services-body {
+    background-color: black;
+    padding: 3%;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+#our-services-body #os-title {
+    font-family: 'Cinzel';
+    font-size: 40px;
+}
+
+#os-card-contents {
+    display: flex;
+    justify-content: space-around;
+}
+
+#os-card-1,
+#os-card-2,
+#os-card-3 {
+    width: 25%;
+    aspect-ratio: 1/1;
+    position: relative;
+}
+
+#os-card-1 img,
+#os-card-2 img,
+#os-card-3 img {
+    width: 100%;
+    border-radius: 20px;
+    opacity: .5;
+}
+
+#os-card-1-details,
+#os-card-2-details,
+#os-card-3-details {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 2%;
+
+}
+
+
+#os-card-1-details label:first-child,
+#os-card-2-details label:first-child,
+#os-card-3-details label:first-child {
+    font-family: 'Lato';
+    font-size: 24px;
+}
+
+#os-card-1-details label:last-child,
+#os-card-2-details label:last-child,
+#os-card-3-details label:last-child {
+    font-family: 'Lato';
+    font-size: 16px;
+}
+
+
+
+#os-card-1-details button,
+#os-card-2-details button,
+#os-card-3-details button {
+    width: 40%;
+    margin: auto;
+    padding: 10px;
+    border-radius: 25px;
+    border: none;
+    font-size: 11px;
+    background-color: white;
+    cursor: pointer;
+}
+
+
+
+#call-or-visit-body {
+    padding: 4% 3%;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+
+}
+
+#call-or-visit-header {
+    text-align: center;
+}
+
+#call-or-visit-header label {
+    color: black;
+    font-family: 'Cinzel';
+    font-size: 40px;
+
+
+}
+
+#call-or-visit-contents {
+    display: flex;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+#contact-us-body {
+
+    width: 70%;
+    display: flex;
+    gap: 20px;
+}
+
+#contact-us-left {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#contact-us-left label {
+    text-align: start;
+    font-size: 28px;
+    font-family: 'Lato';
+}
+
+#contact-us-left p {
+    text-align: center;
+}
+
+#contact-us-left button {
+    width: 50%;
+    padding: 15px;
+    margin: auto;
+    background-color: black;
+    color: white;
+    border-radius: 24px;
+    font-size: 15px;
+    border: none;
+    cursor: pointer;
+}
+
+#contact-us-left input {
+    border: none;
+    border-bottom: 1px solid rgb(83, 83, 83);
+    outline: none;
+    padding: 15px 5px;
+    background-color: transparent;
+}
+
+#contact-us-left textarea {
+    border: none;
+    border-bottom: 1px solid rgb(83, 83, 83);
+    outline: none;
+    padding: 25px 5px;
+    background-color: transparent;
+
+}
+
+
+
+#contact-us-left p {
+    font-family: 'Roboto';
+    font-size: 14px;
+}
+
+
+
+#contact-us-right {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+#contact-us-right button {
+    width: 60%;
+    padding: 10px;
+    background-color: rgb(44, 62, 80, 90%);
+    color: white;
+    border: none;
+    border-radius: 23px;
+}
+
+#contact-info-whatsApp {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#contact-info-whatsApp label:first-child {
+    font-family: 'Lato';
+    font-size: 26px;
+    font-weight: 600;
+}
+
+#contact-info-whatsApp label {
+    font-family: 'Roboto';
+    font-weight: lighter;
+    font-size: 20px;
+}
+
+
+
+
+#office-hours-body {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+
+#office-hours-body label:first-child {
+    font-family: 'Lato';
+    font-size: 26px;
+    font-weight: 600;
+    margin-top: 0;
+}
+
+
+#office-hours-body label {
+    font-family: 'Lato';
+    font-size: 20px;
+    display: flex;
+    gap: 10px;
+    align-items: top;
+}
+
+span {
+    font-size: 15px;
+    text-align: center;
+    margin-top: 4px;
+}
+#office-hours-body details{
+    margin-top: 4px;
+}
+#office-hours-body details label {
+    font-size: 15px;
+    
+}
+
+
+#map-location-body {
+    box-sizing: border-box;
+    width: 30%;
+}
+
+
+#contact-us-left a {
+    color: black;
+    cursor: pointer;
+}
+
+
+#map {
+    height: 500px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+
+details {
+    font-size: 15px;
+    text-align: start;
+    margin-left: 10px;
+}
+
+
+details summary {
+    list-style: none;
+    cursor: pointer;
+    position: relative;
+    padding-right: 20px;
+
+}
+
+
+details summary::marker {
+    content: "";
+    display: none;
+}
+
+details summary::after {
+    content: "▼";
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 12px;
+}
+
+details[open] summary::after {
+    content: "▲"
+}
+
+
+
+
+
+
+
+#footer-body {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 2% 1%;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+}
+
+
+#line-break {
+    width: 50px;
+    background-color: white;
+    height: 3px;
+    border-radius: 10px;
+    margin: 20px auto;
+
+}
+
+#footer-body img {
+    width: 150px;
+    margin: auto;
+
+}
+
+
+#social-media-icons {
+    display: flex;
+    gap: 10px;
+    margin: auto;
+    padding: 10px;
+}
+
+#social-media-icons i {
+    font-size: 23px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*tablet*/
+@media (max-width:1000px) {
+    #headerRight {
+        background-color: #f3f3f3;
+        width: 100%;
+        position: fixed;
+        height: 100%;
+        z-index: 2;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 5%;
+        bottom: -100%;
+        transition: .1s;
+    }
+
+    #mobileNav {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        cursor: pointer;
+        position: absolute;
+        right: 6%;
+        top: 30px;
+        z-index: 2;
+
+    }
+
+    #mobileNav #line1 {
+        width: 20px;
+        height: 2px;
+        background-color: #828282;
+        right: 3%;
+        transition: .4s;
+        cursor: pointer;
+    }
+
+    #mobileNav #line2 {
+        width: 20px;
+        height: 2px;
+        background-color: #828282;
+        right: 3%;
+        transition: .4s;
+        cursor: pointer;
+    }
+
+    #profileQuote {
+        font-family: 'Roboto';
+        font-size: 16px;
+        width: 80%;
+        margin: 0 auto 10px auto;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    #getItSoldContents {
+        width: 100%;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    #getItSoldHeader {
+        padding: 50px;
+        text-align: center;
+        font-family: 'Antic Didone';
+        font-size: 40px;
+    }
+
+    #content-1,
+
+    #content-3 {
+        width: 70%;
+        display: flex;
+        box-sizing: border-box;
+        flex-direction: column;
+
+    }
+
+    #content-2 {
+        width: 70%;
+        margin: auto;
+        display: flex;
+        flex-direction: column-reverse;
+        box-sizing: border-box;
+    }
+
+    #content-1-left,
+    #content-3-left {
+        width: 100%;
+
+    }
+
+    #content-1-left img,
+    #content-3-left img {
+        width: 100%;
+        height: 100%;
+    }
+
+    #content-2-rightUnique {
+        width: 100%;
+    }
+
+    #content-2-rightUnique img {
+        width: 100%;
+        height: 100%;
+    }
+
+    #content-2-leftUnique {
+        width: 100%;
+        background-color: rgb(44, 62, 80, 90%);
+        color: white;
+        padding: 10% 2%;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        align-items: center;
+        text-align: center;
+        justify-content: center;
+        box-sizing: border-box;
+        margin-top: -4px;
+    }
+
+    #content-1-right,
+    #content-3-right {
+        width: 100%;
+        background-color: rgb(44, 62, 80, 90%);
+        color: white;
+        padding: 10% 2%;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        align-items: center;
+        text-align: center;
+        justify-content: center;
+        box-sizing: border-box;
+        margin-top: -4px;
+
+
+    }
+
+    #content-1-right #content-1-mainText,
+    #content-2-leftUnique #content-2-mainText,
+    #content-3-right #content-3-mainText {
+        font-family: 'Lato';
+        font-size: 24px;
+    }
+
+    #content-1-right #content-1-subText,
+    #content-2-leftUnique #content-2-subText,
+    #content-3-right #content-3-subText {
+        font-family: 'Lato';
+        font-size: 16px;
+    }
+
+
+
+
+
+
+
+    #content-search-1,
+    #content-search-2 {
+        width: 70%;
+        margin: auto;
+        display: flex;
+        gap: 15px;
+    }
+
+
+
+
+
+
+
+    #find-your-dream-home-results-grid-contents {
+        box-sizing: border-box;
+        width: 100%;
+        margin: auto;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    #find-your-dream-home-results-header {
+        width: 100%;
+        margin: auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+
+
+
+    #partnersBody img {
+        max-width: 70px;
+    }
+
+
+
+
+
+
+
+
+    #photo-galery-contents-preview img {
+        max-width: 700px;
+    }
+
+    #photo-galery-contents-preview button {
+        height: 50px;
+        aspect-ratio: 1/3;
+        font-size: 20px;
+        cursor: pointer;
+        background-color: black;
+        border: 1px solid rgb(161, 161, 161);
+        border-radius: 5px;
+        color: white;
+        font-weight: bold;
+        text-align: center;
+
+    }
+
+    #photo-galery-button-list {
+        display: flex;
+        gap: 10px;
+
+        margin: auto;
+    }
+
+    #photo-galery-button-list img {
+        max-width: 40px;
+        aspect-ratio: 1/1;
+        cursor: pointer;
+        border: 2px solid black;
+    }
+
+    #photo-galery-button-list img.active {
+        border: 2px solid white;
+    }
+
+
+
+
+
+
+
+    #call-or-visit-header label {
+        color: black;
+        font-family: 'Cinzel';
+        font-size: 25px;
+
+
+    }
+
+
+    #call-or-visit-contents {
+        display: flex;
+        width: 100%;
+        box-sizing: border-box;
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    #contact-us-body {
+
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 50px;
+        padding: 3%;
+        box-sizing: border-box;
+    }
+
+
+    #contact-us-left {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    #contact-us-left label {
+        text-align: start;
+        font-size: 18px;
+        font-family: 'Lato';
+    }
+
+    #contact-us-left p {
+        text-align: center;
+    }
+
+    #contact-us-left button {
+        width: 200px;
+        padding: 15px;
+        margin: auto;
+        background-color: black;
+        color: white;
+        border-radius: 24px;
+        font-size: 13px;
+        border: none;
+        cursor: pointer;
+    }
+
+    #contact-us-left input {
+        border: none;
+        border-bottom: 1px solid rgb(83, 83, 83);
+        outline: none;
+        padding: 10px 5px;
+        background-color: transparent;
+    }
+
+    #contact-us-left textarea {
+        border: none;
+        border-bottom: 1px solid rgb(83, 83, 83);
+        outline: none;
+        padding: 10px 5px;
+        background-color: transparent;
+
+    }
+
+
+
+    #contact-us-left p {
+        font-family: 'Roboto';
+        font-size: 12px;
+    }
+
+
+
+    #contact-us-right {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    #contact-us-right button {
+        width: 230px;
+        padding: 10px;
+        background-color: rgb(44, 62, 80, 90%);
+        color: white;
+        border: none;
+        border-radius: 23px;
+        font-size: 13px;
+
+    }
+
+    #contact-info-whatsApp {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    #contact-info-whatsApp label:first-child {
+        font-family: 'Lato';
+        font-size: 20px;
+        font-weight: 600;
+    }
+
+    #contact-info-whatsApp label {
+        font-family: 'Roboto';
+        font-weight: lighter;
+        font-size: 15px;
+    }
+
+
+
+
+    #office-hours-body {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+
+    #office-hours-body label:first-child {
+        font-family: 'Lato';
+        font-size: 20px;
+        font-weight: 600;
+    }
+
+
+    #office-hours-body label {
+        font-family: 'Lato';
+        font-size: 15px;
+
+    }
+
+    #office-hours-body p {
+        font-size: 14px;
+        text-align: center;
+    }
+
+
+
+    #map-location-body {
+        background-color: rebeccapurple;
+        width: 100%;
+    }
+
+
+    #contact-us-left a {
+        color: black;
+        cursor: pointer;
+    }
+
+
+    #map {
+        height: 500px;
+        width: 100%;
+    }
+
+
+
+
+
+
+
+
+
+
+}
+
+
+
+@media (max-width:850px) {
+
+    #webIntroBody {
+        width: 100%;
+        position: relative;
+        height: 850px;
+    }
+
+
+
+
+    #webIntroBodyLeft {
+        box-sizing: border-box;
+        width: 100%;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        justify-content: start;
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        left: 10%;
+        z-index: 1;
+    }
+
+    #webIntroBodyLeft #subTextIntro {
+        font-size: 22px;
+        font-family: 'Roboto';
+    }
+
+    #webIntroBodyLeft #mainTextIntro {
+        font-size: 90px;
+        font-family: 'Cinzel Decorative';
+        font-weight: bold;
+    }
+
+    #webIntroBodyLeft button {
+        font-family: 'Comfortaa';
+        width: 159px;
+        padding: 18px;
+        border-radius: 25px;
+        border: none;
+        background-color: black;
+        color: white;
+        cursor: pointer;
+    }
+
+    #webIntroBodyImgBodyRight {
+        width: calc(100% - 20%);
+        right: 0;
+        position: absolute;
+        top: 70%;
+        transform: translateY(-70%);
+        padding: 30px 6%;
+        display: flex;
+        justify-content: end;
+        gap: 20px;
+    }
+
+    #webIntroBodyImgBodyRight img {
+        width: 80%;
+        align-items: end;
+        text-align: end;
+        position: relative;
+        z-index: 0;
+        opacity: 0.7;
+
+    }
+
+    #partnersBody img {
+        max-width: 50px;
+    }
+
+
+    #photo-galery-contents-preview img {
+        max-width: 600px;
+    }
+
+    #photo-galery-contents-preview button {
+        height: 50px;
+        aspect-ratio: 1/3;
+        font-size: 20px;
+        cursor: pointer;
+        background-color: black;
+        border: 1px solid rgb(161, 161, 161);
+        border-radius: 5px;
+        color: white;
+        font-weight: bold;
+        text-align: center;
+
+    }
+
+    #photo-galery-button-list {
+        display: flex;
+        gap: 10px;
+
+        margin: auto;
+    }
+
+    #photo-galery-button-list img {
+        max-width: 35px;
+        aspect-ratio: 1/1;
+        cursor: pointer;
+        border: 2px solid black;
+    }
+
+    #photo-galery-button-list img.active {
+        border: 2px solid white;
+    }
+
+
+
+
+
+    #our-services-body {
+        background-color: black;
+        padding: 3%;
+        color: white;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+        box-sizing: border-box;
+    }
+
+    #our-services-body #os-title {
+        font-family: 'Cinzel';
+        font-size: 30px;
+    }
+
+    #os-card-contents {
+        display: flex;
+        justify-content: space-around;
+    }
+
+    #os-card-1,
+    #os-card-2,
+    #os-card-3 {
+        width: 25%;
+        aspect-ratio: 1/1;
+        position: relative;
+    }
+
+    #os-card-1 img,
+    #os-card-2 img,
+    #os-card-3 img {
+        width: 100%;
+        border-radius: 20px;
+        opacity: .5;
+    }
+
+    #os-card-1-details,
+    #os-card-2-details,
+    #os-card-3-details {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        padding: 2%;
+    }
+
+
+    #os-card-1-details label:first-child,
+    #os-card-2-details label:first-child,
+    #os-card-3-details label:first-child {
+        font-family: 'Lato';
+        font-size: 18px;
+    }
+
+    #os-card-1-details label:last-child,
+    #os-card-2-details label:last-child,
+    #os-card-3-details label:last-child {
+        font-family: 'Lato';
+        font-size: 7px;
+    }
+
+
+
+    #os-card-1-details button,
+    #os-card-2-details button,
+    #os-card-3-details button {
+        width: 80%;
+        margin: auto;
+        padding: 10px;
+        border-radius: 15px;
+        border: none;
+
+
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+}
+
+
+
+
+
+@media (max-width:680px) {
+    #find-your-dream-home-results-grid-contents {
+        box-sizing: border-box;
+
+        width: 100%;
+        margin: auto;
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    #content-search-1,
+    #content-search-2 {
+        width: 80%;
+        margin: auto;
+        display: flex;
+        gap: 15px;
+    }
+
+
+    #partnersBody img {
+        max-width: 40px;
+    }
+
+
+
+
+    #our-services-body {
+        background-color: black;
+        padding: 10% 3%;
+        color: white;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+        box-sizing: border-box;
+        margin-top: -2px;
+    }
+
+    #our-services-body #os-title {
+        font-family: 'Cinzel';
+        font-size: 25px;
+    }
+
+    #os-card-contents {
+        display: flex;
+        flex-direction: column;
+
+        gap: 20px;
+
+    }
+
+    #os-card-1,
+    #os-card-2,
+    #os-card-3 {
+        width: 80%;
+        aspect-ratio: 1/1;
+        position: relative;
+        margin: auto;
+    }
+
+    #os-card-1 img,
+    #os-card-2 img,
+    #os-card-3 img {
+        width: 100%;
+        border-radius: 20px;
+        opacity: .5;
+    }
+
+    #os-card-1-details,
+    #os-card-2-details,
+    #os-card-3-details {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        padding: 2%;
+    }
+
+
+    #os-card-1-details label:first-child,
+    #os-card-2-details label:first-child,
+    #os-card-3-details label:first-child {
+        font-family: 'Lato';
+        font-size: 22px;
+    }
+
+    #os-card-1-details label:last-child,
+    #os-card-2-details label:last-child,
+    #os-card-3-details label:last-child {
+        font-family: 'Lato';
+        font-size: 14px;
+    }
+
+
+
+    #os-card-1-details button,
+    #os-card-2-details button,
+    #os-card-3-details button {
+        width: 40%;
+        margin: auto;
+        padding: 10px;
+        border-radius: 15px;
+        border: none;
+
+
+    }
+
+
+
+
+
+
+
+
+
+
+    #footer-body label {
+        font-size: 12px;
+    }
+
+
+
+
+}
+
+
+
+
+/*mobile*/
+
+@media (max-width:600px) {
+
+
+    #mobileNav {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        cursor: pointer;
+        position: absolute;
+        right: 6%;
+        top: 30px;
+
+    }
+
+    #mobileNav #line1 {
+        width: 20px;
+        height: 2px;
+        background-color: #828282;
+        right: 3%;
+        transition: .4s;
+        cursor: pointer;
+    }
+
+    #mobileNav #line2 {
+        width: 20px;
+        height: 2px;
+        background-color: #828282;
+        right: 3%;
+        transition: .4s;
+        cursor: pointer;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+    #webIntroBody {
+        width: 100%;
+        position: relative;
+        height: 650px;
+    }
+
+
+
+
+    #webIntroBodyLeft {
+        box-sizing: border-box;
+        width: 100%;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        position: absolute;
+        top: 40%;
+        transform: translateY(-40%);
+        z-index: 1;
+        text-align: center;
+
+        left: 0;
+    }
+
+    #webIntroBodyLeft #subTextIntro {
+        font-size: 15px;
+        font-family: 'Roboto';
+    }
+
+    #webIntroBodyLeft #mainTextIntro {
+        font-size: 30px;
+        font-family: 'Cinzel Decorative';
+        font-weight: bold;
+    }
+
+    #webIntroBodyLeft button {
+        font-family: 'Comfortaa';
+        width: 109px;
+        padding: 10px;
+        border-radius: 25px;
+        border: none;
+        background-color: black;
+        color: white;
+        cursor: pointer;
+        font-size: 8px;
+        margin: auto;
+    }
+
+    #webIntroBodyImgBodyRight {
+        width: calc(100% - 20%);
+        right: 0;
+        position: absolute;
+        top: 70%;
+        transform: translateY(-70%);
+        padding: 30px 6%;
+        display: flex;
+        justify-content: end;
+        gap: 20px;
+    }
+
+    #webIntroBodyImgBodyRight img {
+        width: 80%;
+        align-items: end;
+        text-align: end;
+        position: relative;
+        z-index: 0;
+        opacity: 0.7;
+        display: none;
+
+    }
+
+
+
+
+
+
+
+
+
+    #profileBody {
+        background: linear-gradient(#1C1C1C, #313131);
+        width: 100%;
+        height: fit-content;
+        color: white;
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        padding: 3%;
+        box-sizing: border-box;
+
+    }
+
+
+    #profileName {
+        font-family: 'Cinzel';
+        font-size: 25px;
+    }
+
+    #profileSubText {
+        font-family: 'Roboto';
+        font-size: 10px;
+    }
+
+
+    #profileImageBody {
+        width: fit-content;
+        height: fit-content;
+        margin: 20px auto;
+    }
+
+    #profileImageBody img {
+        width: 283px;
+        aspect-ratio: 1/1;
+        border-radius: 50%;
+        border: 5px solid white;
+    }
+
+    #profileQuote {
+        font-family: 'Roboto';
+        font-size: 11px;
+        width: 85%;
+        margin: 0 auto 10px auto;
+    }
+
+
+    #profilePhobeNumberBody {
+        font-family: 'Roboto';
+        font-size: 12px;
+        display: flex;
+        gap: 10px;
+        margin: 0 auto;
+        align-items: center;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    #getItSoldBody {
+        width: 100%;
+        box-sizing: none;
+
+    }
+
+    #getItSoldContents {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    #getItSoldHeader {
+        padding: 20px;
+        text-align: center;
+        font-family: 'Antic Didone';
+        font-size: 25px;
+    }
+
+    #content-1,
+    #content-2,
+    #content-3 {
+
+        width: 85%;
+        margin: auto;
+        display: flex;
+
+    }
+
+    #content-1-left,
+    #content-3-left {
+        width: 100%;
+
+    }
+
+    #content-1-left img,
+    #content-3-left img {
+        width: 100%;
+        height: 100%;
+    }
+
+    #content-2-rightUnique {
+        width: 100%;
+    }
+
+    #content-2-rightUnique img {
+        width: 100%;
+        height: 100%;
+    }
+
+    #content-2-leftUnique {
+        width: 100%;
+        background-color: rgb(44, 62, 80, 90%);
+        color: white;
+        padding: 10% 3%;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        align-items: center;
+        text-align: center;
+        justify-content: center;
+    }
+
+    #content-1-right,
+    #content-3-right {
+        width: 100%;
+        background-color: rgb(44, 62, 80, 90%);
+        color: white;
+        padding: 10% 3%;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        align-items: center;
+        text-align: center;
+        justify-content: center;
+
+    }
+
+    #content-1-right #content-1-mainText,
+    #content-2-leftUnique #content-2-mainText,
+    #content-3-right #content-3-mainText {
+        font-family: 'Lato';
+        font-size: 18px;
+    }
+
+    #content-1-right #content-1-subText,
+    #content-2-leftUnique #content-2-subText,
+    #content-3-right #content-3-subText {
+        font-family: 'Lato';
+        font-size: 12px;
+    }
+
+
+
+
+    #find-your-dream-home-title {
+        font-family: 'Cinzel';
+        font-size: 25px;
+
+    }
+
+
+
+    #content-search-1,
+    #content-search-2 {
+        width: 80%;
+        margin: auto;
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    #content-search-1 select,
+    #content-search-2 select {
+        width: 100%;
+        padding: 10px;
+        cursor: pointer;
+        color: rgb(70, 70, 70);
+        font-size: 13px;
+    }
+
+    #content-search-2 input {
+        width: 100%;
+        padding: 10px;
+        box-sizing: border-box;
+    }
+
+    #content-search-2 button {
+        padding: 10px;
+        width: 100%;
+        border: none;
+        color: white;
+        background-color: rgb(44, 62, 80, 90%);
+        cursor: pointer;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    #photo-galery-body label {
+        font-size: 25px;
+    }
+
+    #photo-galery-contents-preview img {
+        max-width: 330px;
+    }
+
+    #photo-galery-contents-preview button {
+        height: 30px;
+        aspect-ratio: 1/3;
+        font-size: 20px;
+        cursor: pointer;
+        background-color: black;
+        border: 1px solid rgb(161, 161, 161);
+        border-radius: 5px;
+        color: white;
+        font-weight: bold;
+        text-align: center;
+        display: none;
+
+    }
+
+
+    #photo-galery-button-list {
+        display: flex;
+        gap: 10px;
+
+        margin: auto;
+    }
+
+    #photo-galery-button-list img {
+        max-width: 30px;
+        aspect-ratio: 1/1;
+        cursor: pointer;
+        border: 2px solid black;
+    }
+
+    #photo-galery-button-list img.active {
+        border: 2px solid white;
+    }
+
+
+}

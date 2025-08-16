@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marci Metzger Homes - Real Estate Agent, Real Estate Realtor</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+    <link href='https://fonts.googleapis.com/css?family=Rubik' rel='stylesheet'>
+    <script src="https://kit.fontawesome.com/2820820f6e.js" crossorigin="anonymous"></script>
+    <link href='https://fonts.googleapis.com/css?family=Cinzel Decorative' rel='stylesheet'>
+    <link href='https://fonts.googleapis.com/css?family=Roboto' rel='stylesheet'>
+    <link href='https://fonts.googleapis.com/css?family=Comfortaa' rel='stylesheet'>
+    <link href='https://fonts.googleapis.com/css?family=Cinzel' rel='stylesheet'>
+    <link href='https://fonts.googleapis.com/css?family=Antic Didone' rel='stylesheet'>
+    <link href='https://fonts.googleapis.com/css?family=Lato' rel='stylesheet'>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+</head>
+
+<body>
+
+    <div id="header">
+        <div id="headerLeft">
+            <img src="./assets/logo.png" alt="">
+        </div>
+        <div id="headerRight">
+            <a href="/index.html">HOME</a>
+            <a>LISTINGS</a>
+            <a>LET'S MOVE</a>
+            <a>ABOUT US</a>
+        </div>
+        <div id="mobileNav">
+            <label id="line1"></label>
+            <label id="line2"></label>
+        </div>
+    </div>
+
+    <div id="webIntroBody">
+        <div id="webIntroBodyLeft">
+            <label id="subTextIntro" for="">MARCI METZGER - THE RIDGE REALTY GROUP</label>
+            <label id="mainTextIntro" for="">Pahrump Realtor</label>
+            <button>CALL NOW</button>
+        </div>
+        <div id="webIntroBodyImgBodyRight">
+            <img src="./assets/introBg.png" alt="">
+        </div>
+    </div>
+
+
+    <div id="profileBody">
+        <label id="profileName" for="">MARCI METZGER</label>
+        <label id="profileSubText" for="">REALTOR FOR NEARLY 3 DECADES!</label>
+        <div id="profileImageBody">
+            <img src="./assets/ppp.webp" alt="">
+        </div>
+        <label id="profileQuote" for="">“I enjoy living in the Mountain Falls community and will strive to find you a
+            home that will suit your lifestyle just as this community does mine.”</label>
+        <div id="profilePhobeNumberBody">
+            <i class="fa-solid fa-phone"></i>
+            <label id="profilePhoneNumber" for="">206-919-6886</label>
+        </div>
+    </div>
+
+
+    <div id="getItSoldBody">
+        <div id="getItSoldHeader">
+            <label for="">GET IT SOLD</label>
+        </div>
+
+        <div id="getItSoldContents">
+            <div id="content-1">
+                <div id="content-1-left">
+                    <img src="./assets/gis1.webp" alt="">
+                </div>
+                <div id="content-1-right">
+                    <label id="content-1-mainText" for="">Top Residential Sales Last 5 Years</label>
+                    <label id="content-1-subText" for="">We helped nearly 90 clients in 2021, and closed 28.5 million in
+                        sales!
+                        Our team works hard everyday to grow and learn, so that we may continue to excel in our market.
+                        Our clients deserve our best, & we want to make sure our best is better every year.</label>
+                </div>
+            </div>
+            <div id="content-2">
+
+                <div id="content-2-leftUnique">
+                    <label id="content-2-mainText" for="">Don't Just List it...</label>
+                    <label id="content-2-subText" for="">Get it SOLD! We exhaust every avenue to ensure our listings are
+                        at the fingertips of every possible buyer, getting you top dollar for your home.</label>
+                </div>
+                <div id="content-2-rightUnique">
+                    <img src="./assets/gis2.webp" alt="">
+                </div>
+
+            </div>
+            <div id="content-3">
+                <div id="content-3-left">
+                    <img src="./assets/gis3.webp" alt="">
+                </div>
+                <div id="content-3-right">
+                    <label id="content-3-mainText" for="">Guide to Buyers</label>
+                    <label id="content-3-subText" for="">Nobody knows the market like we do. Enjoy having a pro at your
+                        service. Market analysis, upgrades lists, contractors on speed dial, & more!</label>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+
+    <div id="find-your-dream-home-body">
+        <label id="find-your-dream-home-title" for="">Find Your Dream Home</label>
+        <div id="content-search-1">
+            <select name="" id="">
+                <option value="" disabled selected hidden>Location</option>
+            </select>
+            <select name="" id="">
+                <option value="" disabled selected hidden>Type</option>
+            </select>
+        </div>
+        <div id="content-search-2">
+            <select name="" id="">
+                <option value="" disabled selected hidden>Any Number</option>
+                <option value="+1">Studio</option>
+                <option value="+1">+1</option>
+                <option value="+2">+2</option>
+                <option value="+3">+3</option>
+                <option value="+4">+4</option>
+                <option value="+5">+5</option>
+                <option value="+6">+6</option>
+            </select>
+            <select name="" id="">
+                <option value="" disabled selected hidden>Any Number</option>
+                <option value="+1">+1</option>
+                <option value="+2">+2</option>
+                <option value="+3">+3</option>
+                <option value="+4">+4</option>
+                <option value="+5">+5</option>
+                <option value="+6">+6</option>
+            </select>
+            <input type="number" placeholder="Min Price">
+            <input type="number" placeholder="Max Price">
+            <button>Search</button>
+        </div>
+    </div>
+
+
+    <div id="find-your-dream-home-results-body">
+
+        <div id="find-your-dream-home-results-grid-body">
+            <div id="find-your-dream-home-results-header">
+                <div id="find-your-dream-home-results-left">
+                    <label for="">8 results were found</label>
+                </div>
+                <div id="find-your-dream-home-results-right">
+                    <label for="">Sort by</label>
+                    <select name="" id="">
+                        <option value="" selected>Newest</option>
+                        <option value="">Oldest</option>
+                        <option value="">Low to High</option>
+                        <option value="">High to Low</option>
+                    </select>
+                </div>
+            </div>
+            <div id="find-your-dream-home-results-grid-contents">
+                <div id="card-body-contents">
+                    <img src="./assets/grid1.png" alt="">
+                    <div id="card-details">
+                        <label for="">$ 1,000,000</label>
+                        <label for="">Lorem ipsum dolor sit amet</label>
+                        <div id="card-location">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <label for="">Lorem ipsum dolor sit amet</label>
+                        </div>
+                        <div id="card-bed-and-bath">
+                            <div id="card-bedroom">
+                                <i class="fa-solid fa-bed"></i>
+                                <label for="">3</label>
+                            </div>
+                            <div id="card-bath">
+                                <i class="fa-solid fa-bath"></i>
+                                <label for="">5</label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+                <div id="card-body-contents">
+                    <img src="./assets/grid2.png" alt="">
+                    <div id="card-details">
+                        <label for="">$ 1,000,000</label>
+                        <label for="">Lorem ipsum dolor sit amet</label>
+                        <div id="card-location">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <label for="">Lorem ipsum dolor sit amet</label>
+                        </div>
+                        <div id="card-bed-and-bath">
+                            <div id="card-bedroom">
+                                <i class="fa-solid fa-bed"></i>
+                                <label for="">3</label>
+                            </div>
+                            <div id="card-bath">
+                                <i class="fa-solid fa-bath"></i>
+                                <label for="">5</label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+                <div id="card-body-contents">
+                    <img src="./assets/grid3.png" alt="">
+                    <div id="card-details">
+                        <label for="">$ 1,000,000</label>
+                        <label for="">Lorem ipsum dolor sit amet</label>
+                        <div id="card-location">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <label for="">Lorem ipsum dolor sit amet</label>
+                        </div>
+                        <div id="card-bed-and-bath">
+                            <div id="card-bedroom">
+                                <i class="fa-solid fa-bed"></i>
+                                <label for="">3</label>
+                            </div>
+                            <div id="card-bath">
+                                <i class="fa-solid fa-bath"></i>
+                                <label for="">5</label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+
+                <div id="card-body-contents">
+                    <img src="./assets/grid4.png" alt="">
+                    <div id="card-details">
+                        <label for="">$ 1,000,000</label>
+                        <label for="">Lorem ipsum dolor sit amet</label>
+                        <div id="card-location">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <label for="">Lorem ipsum dolor sit amet</label>
+                        </div>
+                        <div id="card-bed-and-bath">
+                            <div id="card-bedroom">
+                                <i class="fa-solid fa-bed"></i>
+                                <label for="">3</label>
+                            </div>
+                            <div id="card-bath">
+                                <i class="fa-solid fa-bath"></i>
+                                <label for="">5</label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+                <div id="card-body-contents">
+                    <img src="./assets/grid3.png" alt="">
+                    <div id="card-details">
+                        <label for="">$ 1,000,000</label>
+                        <label for="">Lorem ipsum dolor sit amet</label>
+                        <div id="card-location">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <label for="">Lorem ipsum dolor sit amet</label>
+                        </div>
+                        <div id="card-bed-and-bath">
+                            <div id="card-bedroom">
+                                <i class="fa-solid fa-bed"></i>
+                                <label for="">3</label>
+                            </div>
+                            <div id="card-bath">
+                                <i class="fa-solid fa-bath"></i>
+                                <label for="">5</label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+                <div id="card-body-contents">
+                    <img src="./assets/grid1.png" alt="">
+                    <div id="card-details">
+                        <label for="">$ 1,000,000</label>
+                        <label for="">Lorem ipsum dolor sit amet</label>
+                        <div id="card-location">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <label for="">Lorem ipsum dolor sit amet</label>
+                        </div>
+                        <div id="card-bed-and-bath">
+                            <div id="card-bedroom">
+                                <i class="fa-solid fa-bed"></i>
+                                <label for="">3</label>
+                            </div>
+                            <div id="card-bath">
+                                <i class="fa-solid fa-bath"></i>
+                                <label for="">5</label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+                <div id="card-body-contents">
+                    <img src="./assets/grid4.png" alt="">
+                    <div id="card-details">
+                        <label for="">$ 1,000,000</label>
+                        <label for="">Lorem ipsum dolor sit amet</label>
+                        <div id="card-location">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <label for="">Lorem ipsum dolor sit amet</label>
+                        </div>
+                        <div id="card-bed-and-bath">
+                            <div id="card-bedroom">
+                                <i class="fa-solid fa-bed"></i>
+                                <label for="">3</label>
+                            </div>
+                            <div id="card-bath">
+                                <i class="fa-solid fa-bath"></i>
+                                <label for="">5</label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+                <div id="card-body-contents">
+                    <img src="./assets/grid2.png" alt="">
+                    <div id="card-details">
+                        <label for="">$ 1,000,000</label>
+                        <label for="">Lorem ipsum dolor sit amet</label>
+                        <div id="card-location">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <label for="">Lorem ipsum dolor sit amet</label>
+                        </div>
+                        <div id="card-bed-and-bath">
+                            <div id="card-bedroom">
+                                <i class="fa-solid fa-bed"></i>
+                                <label for="">3</label>
+                            </div>
+                            <div id="card-bath">
+                                <i class="fa-solid fa-bath"></i>
+                                <label for="">5</label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+            </div>
+
+
+            <div id="search-results-grid-navigation">
+                <button disabled><i class="fa-solid fa-angle-left"></i></button>
+                <button>1</button>
+                <button disabled>2</button>
+                <button disabled>3</button>
+                <button disabled>4</button>
+                <button disabled>5</button>
+                <button disabled>6</button>
+                <button disabled><i class="fa-solid fa-angle-right"></i></button>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <div id="partnersBody">
+        <img src="./assets/p1.png" alt="">
+        <img src="./assets/p2.png" alt="">
+        <img src="./assets/p3.png" alt="">
+        <img src="./assets/p4.png" alt="">
+    </div>
+
+
+    <div id="photo-galery-body">
+        <label for="">PHOTO GALLERY</label>
+        <div id="photo-galery-contents-preview">
+            <button id="prevPreview"><i class="fa-solid fa-angle-left"></i></button>
+            <img id="pgPreview" src="./assets/pg1.webp" alt="">
+            <button id="nextPreview"><i class="fa-solid fa-angle-right"></i></button>
+        </div>
+        <div id="photo-galery-button-list">
+            <img id="img1" data-id="1" src="./assets/pg1.webp" alt="">
+            <img id="img2" data-id="2" src="./assets/pg2.webp" alt="">
+            <img id="img3" data-id="3" src="./assets/pg3.webp" alt="">
+            <img id="img4" data-id="4" src="./assets/pg4.webp" alt="">
+            <img id="img5" data-id="5" src="./assets/pg5.webp" alt="">
+            <img id="img6" data-id="6" src="./assets/pg6.webp" alt="">
+            <img id="img7" data-id="7" src="./assets/pg7.webp" alt="">
+        </div>
+    </div>
+
+
+    <div id="our-services-body">
+        <label id="os-title" for="">OUR SERVICES</label>
+        <div id="os-card-contents">
+            <div id="os-card-1">
+                <img src="./assets/os1.webp" alt="">
+                <div id="os-card-1-details">
+                    <label for="">Real Estate Done Right</label>
+                    <label for="">Buying, selling, or investing — we'll guide you every step of the way.</label>
+                    <button>READ MORE</button>
+                </div>
+            </div>
+            <div id="os-card-2">
+                <img src="./assets/os2.webp" alt="">
+                <div id="os-card-2-details">
+                    <label for="">Commercial & Residential</label>
+                    <label for="">Condos, mansions, luxury or fixer-uppers — we'll help you find the right fit.</label>
+                    <button>READ MORE</button>
+                </div>
+            </div>
+            <div id="os-card-3">
+                <img src="./assets/os3.webp" alt="">
+                <div id="os-card-3-details">
+                    <label for="">Rely on Expertise</label>
+                    <label for="">Questions about loans or affordability? We'll connect you to the right
+                        experts.</label>
+                    <button>READ MORE</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <div id="call-or-visit-body">
+        <div id="call-or-visit-header">
+            <label for="">CALL OR VIST</label>
+        </div>
+        <div id="call-or-visit-contents">
+            <div id="contact-us-body">
+                <form id="contact-us-left">
+                    <label for="">SEND MESSAGE</label>
+                    <input type="text" placeholder="Name">
+                    <input type="email" placeholder="Email">
+                    <textarea name="" id="" placeholder="Message"></textarea>
+                    <button>Send</button>
+                    <p>This site is protected by <a href="">reCAPTCHA</a> and the Google <a
+                            href="https://policies.google.com/privacy">Privacy Policy</a>
+                        and <a href="https://policies.google.com/terms">Terms of Service</a> apply.</p>
+                </form>
+                <div id="contact-us-right">
+                    <button>Message us on WhatsApp</button>
+                    <div id="contact-info-whatsApp">
+                        <label for="">Marci Metzger - THE RIDGE REALTY GROUP</label>
+                        <label for="">3190 HW-160, Suite F, Pahrump, Nevada 89048, United States</label>
+                        <label for="">(206) 919-6886</label>
+                    </div>
+                    <div id="office-hours-body">
+                        <label for="">Office Hours</label>
+                        <label id="openToday" for="">Open today <span>8:00 AM - 7:00 PM</span></label>
+                        <label id="openDaily" for="">Open daily<details>
+                                <summary>Mon 8:00 AM - 7:00 PM</summary>
+                                <label>Tue 8:00 AM - 7:00 PM</label>
+                                <label>Wed 8:00 AM - 7:00 PM</label>
+                                <label>Thu 8:00 AM - 7:00 PM</label>
+                                <label>Fri 8:00 AM - 7:00 PM</label>
+                                <label>Sat 8:00 AM - 7:00 PM</label>
+                                <label>Sun 8:00 AM - 7:00 PM</label>
+
+                            </details></label>
+                        <p>Appointments outside office hours available upon request. Just call!</p>
+                    </div>
+                </div>
+            </div>
+            <div id="map-location-body">
+
+
+                <div id="map">
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+    <div id="footer-body">
+        <div id="social-media-icons">
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-linkedin"></i>
+            <i class="fa-brands fa-yelp"></i>
+        </div>
+        <label for="">Copyright © 2023 Marci METZGER Homes - All Rights Reserved</label>
+        <div id="line-break">
+
+        </div>
+        <label for="">Powered by</label>
+        <img src="./assets/godaddy.png" alt="asdasdasdasdasdasd">
+
+    </div>
+
+
+
+</body>
+
+</html>
